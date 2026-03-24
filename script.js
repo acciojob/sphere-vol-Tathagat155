@@ -6,7 +6,7 @@ function volume_sphere(e) {
     //Write your code here
 	e.preventDefault();
    radiusValue=Number(radius.value)
-	if(isNaN(radiusValue)){
+	if(isNaN(radiusValue) || radiusValue<0){
 		volume.value="NaN"
 	}else{
 	volume.value=((4/3)*(22/7)*radiusValue*radiusValue*radiusValue).toFixed(4)	
